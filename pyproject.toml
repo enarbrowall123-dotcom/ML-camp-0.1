@@ -3,7 +3,7 @@
 [project]
 name = "ml-camp-0-1"
 version = "0.1.0"
-description = "Add your description here"
+description = "homework_08"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
