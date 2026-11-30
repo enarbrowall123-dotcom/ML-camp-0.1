@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Homework 08 dataset
+homework_08/data/
+homework_08/data.zip
